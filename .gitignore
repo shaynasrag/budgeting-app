@@ -1,0 +1,21 @@
+# Personal data written by budget.py
+learned_categories.json
+budget_settings.json
+category_backups/
+budget_report/
+.budget_report.json
+
+# Statement files (never commit real statements)
+*.csv
+*.ofx
+*.qfx
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
